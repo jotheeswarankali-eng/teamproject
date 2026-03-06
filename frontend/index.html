@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthGuard AI - Fake News Detector</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Advanced AI Fake News Detection platform to verify news authenticity.">
+</head>
+
+<body>
+    <!-- Background Animation Elements -->
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Main App Container -->
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>Truth<span>Guard</span></h1>
+            </div>
+            <p class="subtitle">AI-Powered Misinformation Detection</p>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+
+            <!-- Input Card -->
+            <section class="glass-card input-section">
+                <div class="card-header">
+                    <h2>Verify Article</h2>
+                    <span class="badge">Neural Net v4.2</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="newsInput">Paste the news headline or article excerpt below:</label>
+                    <textarea id="newsInput"
+                        placeholder="E.g., Breaking news: Scientists discover a new element on Mars that can power cities for centuries..."
+                        rows="6"></textarea>
+                </div>
+
+                <div class="action-bar">
+                    <button class="btn btn-primary">
+                        <span class="btn-text">Analyze Authenticity</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                    <button class="btn btn-secondary">Clear</button>
+                </div>
+            </section>
+
+            <!-- Results Card (Mockup) -->
+            <section class="glass-card results-section mockup-visible">
+                <div class="card-header">
+                    <h2>Analysis Report</h2>
+                    <div class="status-indicator warning">
+                        <span class="pulse"></span>
+                        <span class="status-text">Potentially Misleading</span>
+                    </div>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-title">Authenticity Score</div>
+                        <div class="metric-value text-warning">34%</div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill fill-warning" style="width: 34%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-title">Source Credibility</div>
+                        <div class="metric-value text-danger">Low</div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill fill-danger" style="width: 15%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-title">Sentiment</div>
+                        <div class="metric-value text-info">Sensationalist</div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill fill-info" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analysis-details">
+                    <h3>AI Insights</h3>
+                    <ul class="insights-list">
+                        <li><span class="icon">⚠️</span> High usage of emotional trigger words detected.</li>
+                        <li><span class="icon">🔍</span> Cross-referencing against trusted databases found 0
+                            corroborating reports.</li>
+                        <li><span class="icon">🤖</span> Text generation patterns suggest possible synthetic origin (LLM
+                            generated).</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>&copy; 2026 TruthGuard AI. All rights reserved. | <a href="#">Learn about our model</a></p>
+        </footer>
+    </div>
+</body>
+
+</html>
